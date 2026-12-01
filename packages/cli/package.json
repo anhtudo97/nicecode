@@ -27,7 +27,7 @@
         "opentui-spinner": "^0.0.7",
         "pretty-ms": "^10.0.0",
         "react": "^19.2.8",
-        "react-router": "^8.4.0",
+        "react-router": "^8.5.1",
         "zod": "^4.6.5"
     },
     "engines": {
