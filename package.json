@@ -5,7 +5,7 @@
         "packages/*"
     ],
     "dependencies": {
-        "prettier": "^3.9.6"
+        "prettier": "^3.10.1"
     },
     "overrides": {
         "zod": "^4.6.6",
@@ -14,7 +14,9 @@
         "shell-quote": "^1.11.0",
         "lodash": "^4.18.1",
         "vite": "^8.3.3",
-        "deepmerge-ts": "^8.0.0"
+        "deepmerge-ts": "^8.0.0",
+        "cross-spawn": "^7.1.1",
+        "effect": "^3.22.1"
     },
     "devDependencies": {
         "@commitlint/cli": "^21.2.2",
@@ -27,10 +29,10 @@
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-react": "^7.37.5",
         "eslint-plugin-react-hooks": "^7.1.1",
-        "globals": "^17.12.0",
+        "globals": "^17.14.0",
         "husky": "^9.1.7",
         "typescript": "^5.9.3",
-        "typescript-eslint": "^8.69.0"
+        "typescript-eslint": "^8.74.0"
     },
     "scripts": {
         "prepare": "husky",
@@ -45,6 +47,7 @@
         "db:down": "docker compose -f docker/docker-compose.yml down",
         "db:reset": "docker compose -f docker/docker-compose.yml down -v",
         "db:generate": "bun run --cwd packages/database db:generate",
-        "db:studio": "bun run --cwd packages/database db:studio"
+        "db:studio": "bun run --cwd packages/database db:studio",
+        "link:cli": "cd packages/cli && bun link && bun link @nicecode/cli --global"
     }
 }
