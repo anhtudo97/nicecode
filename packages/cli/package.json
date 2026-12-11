@@ -16,10 +16,10 @@
     },
     "dependencies": {
         "dotenv": "^18.0.10",
-        "@ai-sdk/react": "^4.0.189",
+        "@ai-sdk/react": "^4.0.196",
         "@nicecode/shared": "workspace:*",
-        "@opentui/core": "^0.9.9",
-        "@opentui/react": "^0.9.9",
+        "@opentui/core": "^0.9.17",
+        "@opentui/react": "^0.9.17",
         "ai": "^7.0.156",
         "date-fns": "^4.4.0",
         "hono": "^4.13.23",
